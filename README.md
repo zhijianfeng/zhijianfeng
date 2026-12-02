@@ -17,3 +17,13 @@
 ## 一句话
 
 把鱼做好，把账算清，把人带出来。
+
+---
+
+## 仓库
+
+| | 仓库 | 是什么 |
+|---|---|---|
+| 📓 | **[canyin-zhilu](https://github.com/zhijianfeng/canyin-zhilu)** | 餐饮之路。活缔、熟成、温湿度、门店复盘——验证过的结论才写进来，没数字就标「凭手感」。 |
+| 🤖 | **[superagent](https://github.com/zhijianfeng/superagent)** | 用一个 Issue 驱动智能体改代码，结果以 PR 交回。人在 Issue 里下需求，在 PR 里验收。 |
+| 🐟 | **[personal-profile](https://github.com/zhijianfeng/personal-profile)** | 私有。个人认知档案：身份、事业、偏好、系统与时间线。 |
